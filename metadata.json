@@ -1,0 +1,6 @@
+{
+  "name": "Xee Prompt Architect",
+  "description": "A production-ready prompt engineering tool allowing users to construct complex LLM prompts using modular components.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
